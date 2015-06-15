@@ -2,3 +2,5 @@
 ve
 *.egg-info
 *.db
+config.bat
+node_modules
